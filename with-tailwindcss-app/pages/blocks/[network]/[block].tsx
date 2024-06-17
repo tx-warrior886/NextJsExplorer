@@ -93,7 +93,7 @@ export const BlocksPage: NextPage = () => {
                   Transactions
                 </dt>
                 <dd className="order-first text-3xl font-extrabold sm:text-4xl from-teal-500 via-blue-500 to-green-500 bg-gradient-to-r bg-clip-text text-transparent">
-                  {blockInfo.tx_count}
+                  {parseNumber(blockInfo.tx_count)}
                 </dd>
               </div>
             </dl>
@@ -119,21 +119,21 @@ export const BlocksPage: NextPage = () => {
                     >
                       Method Call (Tx Type)
                       <p>From</p>
-                      To
+                      <p>To</p>
                     </th>
                     <th
                       scope="col"
                       className="hidden px-3 py-3.5 text-sm font-semibold lg:table-cell"
                     >
                       Gas Used
-                      <p>Gas Price</p>
+                      <p className="mt-1">Gas Price</p>
                     </th>
                     <th
                       scope="col"
                       className="hidden px-3 py-3.5 text-sm font-semibold lg:table-cell"
                     >
                       Value
-                      <p>Fee</p>
+                      <p className="mt-1">Fee</p>
                     </th>
                     <th
                       scope="col"
